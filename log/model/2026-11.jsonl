@@ -19195,3 +19195,192 @@
 {"run_utc":"2026-11-29T02:07Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T21:00Z","lead_h":42.9,"hs":1.32,"tp":null,"tm":10.75,"dir":240,"grid":{"lat":-35.541668,"lng":136.95836}}
 {"run_utc":"2026-11-29T02:07Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T22:00Z","lead_h":43.9,"hs":1.28,"tp":null,"tm":10.65,"dir":240,"grid":{"lat":-35.541668,"lng":136.95836}}
 {"run_utc":"2026-11-29T02:07Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T23:00Z","lead_h":44.9,"hs":1.26,"tp":null,"tm":10.55,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T03:00Z","lead_h":0.3,"hs":1.7,"tp":null,"tm":10.8,"dir":232,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T04:00Z","lead_h":1.3,"hs":1.66,"tp":null,"tm":10.85,"dir":232,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T05:00Z","lead_h":2.3,"hs":1.62,"tp":null,"tm":10.85,"dir":233,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T06:00Z","lead_h":3.3,"hs":1.58,"tp":null,"tm":10.85,"dir":233,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T07:00Z","lead_h":4.3,"hs":1.56,"tp":null,"tm":10.85,"dir":234,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T08:00Z","lead_h":5.3,"hs":1.56,"tp":null,"tm":10.85,"dir":234,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T09:00Z","lead_h":6.3,"hs":1.54,"tp":null,"tm":10.8,"dir":235,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T10:00Z","lead_h":7.3,"hs":1.52,"tp":null,"tm":10.75,"dir":236,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T11:00Z","lead_h":8.3,"hs":1.5,"tp":null,"tm":10.7,"dir":236,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T12:00Z","lead_h":9.3,"hs":1.48,"tp":null,"tm":10.65,"dir":237,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T13:00Z","lead_h":10.3,"hs":1.46,"tp":null,"tm":10.7,"dir":237,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T14:00Z","lead_h":11.3,"hs":1.44,"tp":null,"tm":10.75,"dir":236,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T15:00Z","lead_h":12.3,"hs":1.42,"tp":null,"tm":10.8,"dir":236,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T16:00Z","lead_h":13.3,"hs":1.42,"tp":null,"tm":10.9,"dir":236,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T17:00Z","lead_h":14.3,"hs":1.4,"tp":null,"tm":11.05,"dir":235,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T18:00Z","lead_h":15.3,"hs":1.4,"tp":null,"tm":10.95,"dir":235,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T19:00Z","lead_h":16.3,"hs":1.44,"tp":null,"tm":10.55,"dir":232,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T20:00Z","lead_h":17.3,"hs":1.5,"tp":null,"tm":9.95,"dir":229,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T21:00Z","lead_h":18.3,"hs":1.54,"tp":null,"tm":9.4,"dir":226,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T22:00Z","lead_h":19.3,"hs":1.64,"tp":null,"tm":8.95,"dir":224,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Rottnest Island","valid_utc":"2026-11-30T23:00Z","lead_h":20.3,"hs":1.74,"tp":null,"tm":8.55,"dir":222,"grid":{"lat":-32.125,"lng":115.375015}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T03:00Z","lead_h":0.3,"hs":1.96,"tp":null,"tm":10.15,"dir":224,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T04:00Z","lead_h":1.3,"hs":1.96,"tp":null,"tm":10.1,"dir":226,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T05:00Z","lead_h":2.3,"hs":1.94,"tp":null,"tm":10.05,"dir":227,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T06:00Z","lead_h":3.3,"hs":1.94,"tp":null,"tm":10,"dir":229,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T07:00Z","lead_h":4.3,"hs":1.92,"tp":null,"tm":10,"dir":229,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T08:00Z","lead_h":5.3,"hs":1.88,"tp":null,"tm":10,"dir":230,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T09:00Z","lead_h":6.3,"hs":1.86,"tp":null,"tm":10.05,"dir":230,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T10:00Z","lead_h":7.3,"hs":1.82,"tp":null,"tm":10.15,"dir":229,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T11:00Z","lead_h":8.3,"hs":1.8,"tp":null,"tm":10.25,"dir":228,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T12:00Z","lead_h":9.3,"hs":1.76,"tp":null,"tm":10.25,"dir":227,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T13:00Z","lead_h":10.3,"hs":1.76,"tp":null,"tm":10.2,"dir":226,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T14:00Z","lead_h":11.3,"hs":1.78,"tp":null,"tm":10,"dir":224,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T15:00Z","lead_h":12.3,"hs":1.78,"tp":null,"tm":9.75,"dir":223,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T16:00Z","lead_h":13.3,"hs":1.88,"tp":null,"tm":9.25,"dir":219,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T17:00Z","lead_h":14.3,"hs":1.98,"tp":null,"tm":8.65,"dir":214,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T18:00Z","lead_h":15.3,"hs":2.08,"tp":null,"tm":8.15,"dir":210,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T19:00Z","lead_h":16.3,"hs":2.14,"tp":null,"tm":7.9,"dir":209,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T20:00Z","lead_h":17.3,"hs":2.22,"tp":null,"tm":7.8,"dir":207,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T21:00Z","lead_h":18.3,"hs":2.28,"tp":null,"tm":7.75,"dir":206,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T22:00Z","lead_h":19.3,"hs":2.32,"tp":null,"tm":7.7,"dir":205,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Cape Naturaliste","valid_utc":"2026-11-30T23:00Z","lead_h":20.3,"hs":2.36,"tp":null,"tm":7.65,"dir":204,"grid":{"lat":-33.541668,"lng":114.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T03:00Z","lead_h":0.3,"hs":1.3,"tp":null,"tm":6.35,"dir":142,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T04:00Z","lead_h":1.3,"hs":1.4,"tp":null,"tm":6.45,"dir":145,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T05:00Z","lead_h":2.3,"hs":1.48,"tp":null,"tm":6.8,"dir":148,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T06:00Z","lead_h":3.3,"hs":1.58,"tp":null,"tm":7.05,"dir":151,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T07:00Z","lead_h":4.3,"hs":1.62,"tp":null,"tm":7.25,"dir":151,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T08:00Z","lead_h":5.3,"hs":1.64,"tp":null,"tm":7.4,"dir":150,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T09:00Z","lead_h":6.3,"hs":1.68,"tp":null,"tm":7.5,"dir":150,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T10:00Z","lead_h":7.3,"hs":1.68,"tp":null,"tm":7.55,"dir":149,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T11:00Z","lead_h":8.3,"hs":1.66,"tp":null,"tm":7.6,"dir":148,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T12:00Z","lead_h":9.3,"hs":1.66,"tp":null,"tm":7.6,"dir":147,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T13:00Z","lead_h":10.3,"hs":1.64,"tp":null,"tm":7.65,"dir":146,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T14:00Z","lead_h":11.3,"hs":1.64,"tp":null,"tm":7.65,"dir":146,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T15:00Z","lead_h":12.3,"hs":1.62,"tp":null,"tm":7.7,"dir":145,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T16:00Z","lead_h":13.3,"hs":1.58,"tp":null,"tm":7.75,"dir":145,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T17:00Z","lead_h":14.3,"hs":1.56,"tp":null,"tm":7.8,"dir":146,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T18:00Z","lead_h":15.3,"hs":1.52,"tp":null,"tm":7.85,"dir":146,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T19:00Z","lead_h":16.3,"hs":1.48,"tp":null,"tm":7.9,"dir":146,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T20:00Z","lead_h":17.3,"hs":1.46,"tp":null,"tm":8,"dir":147,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T21:00Z","lead_h":18.3,"hs":1.42,"tp":null,"tm":8.05,"dir":147,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T22:00Z","lead_h":19.3,"hs":1.38,"tp":null,"tm":8.1,"dir":147,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Sydney","valid_utc":"2026-11-30T23:00Z","lead_h":20.3,"hs":1.36,"tp":null,"tm":8.15,"dir":147,"grid":{"lat":-33.708336,"lng":151.37502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T03:00Z","lead_h":0.3,"hs":1.36,"tp":null,"tm":7.3,"dir":126,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T04:00Z","lead_h":1.3,"hs":1.42,"tp":null,"tm":7.1,"dir":129,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T05:00Z","lead_h":2.3,"hs":1.5,"tp":null,"tm":6.9,"dir":133,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T06:00Z","lead_h":3.3,"hs":1.56,"tp":null,"tm":6.75,"dir":136,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T07:00Z","lead_h":4.3,"hs":1.62,"tp":null,"tm":6.7,"dir":139,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T08:00Z","lead_h":5.3,"hs":1.68,"tp":null,"tm":6.75,"dir":141,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T09:00Z","lead_h":6.3,"hs":1.74,"tp":null,"tm":6.8,"dir":144,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T10:00Z","lead_h":7.3,"hs":1.78,"tp":null,"tm":6.85,"dir":146,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T11:00Z","lead_h":8.3,"hs":1.8,"tp":null,"tm":6.9,"dir":147,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T12:00Z","lead_h":9.3,"hs":1.84,"tp":null,"tm":6.95,"dir":149,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T13:00Z","lead_h":10.3,"hs":1.86,"tp":null,"tm":7,"dir":149,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T14:00Z","lead_h":11.3,"hs":1.9,"tp":null,"tm":7,"dir":149,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T15:00Z","lead_h":12.3,"hs":1.92,"tp":null,"tm":7.05,"dir":149,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T16:00Z","lead_h":13.3,"hs":1.94,"tp":null,"tm":7.1,"dir":149,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T17:00Z","lead_h":14.3,"hs":1.98,"tp":null,"tm":7.1,"dir":148,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T18:00Z","lead_h":15.3,"hs":2,"tp":null,"tm":7.15,"dir":148,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T19:00Z","lead_h":16.3,"hs":2.02,"tp":null,"tm":7.2,"dir":147,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T20:00Z","lead_h":17.3,"hs":2.04,"tp":null,"tm":7.3,"dir":147,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T21:00Z","lead_h":18.3,"hs":2.06,"tp":null,"tm":7.35,"dir":146,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T22:00Z","lead_h":19.3,"hs":2.08,"tp":null,"tm":7.4,"dir":146,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Byron Bay","valid_utc":"2026-11-30T23:00Z","lead_h":20.3,"hs":2.12,"tp":null,"tm":7.45,"dir":146,"grid":{"lat":-28.875,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T03:00Z","lead_h":0.3,"hs":1.68,"tp":null,"tm":6.65,"dir":161,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T04:00Z","lead_h":1.3,"hs":1.7,"tp":null,"tm":6.6,"dir":161,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T05:00Z","lead_h":2.3,"hs":1.74,"tp":null,"tm":6.6,"dir":161,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T06:00Z","lead_h":3.3,"hs":1.76,"tp":null,"tm":6.65,"dir":161,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T07:00Z","lead_h":4.3,"hs":1.8,"tp":null,"tm":6.7,"dir":159,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T08:00Z","lead_h":5.3,"hs":1.82,"tp":null,"tm":6.8,"dir":157,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T09:00Z","lead_h":6.3,"hs":1.86,"tp":null,"tm":6.9,"dir":155,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T10:00Z","lead_h":7.3,"hs":1.94,"tp":null,"tm":7.1,"dir":154,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T11:00Z","lead_h":8.3,"hs":2.02,"tp":null,"tm":7.3,"dir":152,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T12:00Z","lead_h":9.3,"hs":2.1,"tp":null,"tm":7.55,"dir":151,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T13:00Z","lead_h":10.3,"hs":2.16,"tp":null,"tm":7.8,"dir":152,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T14:00Z","lead_h":11.3,"hs":2.2,"tp":null,"tm":8.05,"dir":152,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T15:00Z","lead_h":12.3,"hs":2.26,"tp":null,"tm":8.25,"dir":153,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T16:00Z","lead_h":13.3,"hs":2.26,"tp":null,"tm":8.4,"dir":153,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T17:00Z","lead_h":14.3,"hs":2.28,"tp":null,"tm":8.5,"dir":154,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T18:00Z","lead_h":15.3,"hs":2.28,"tp":null,"tm":8.6,"dir":154,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T19:00Z","lead_h":16.3,"hs":2.26,"tp":null,"tm":8.7,"dir":154,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T20:00Z","lead_h":17.3,"hs":2.22,"tp":null,"tm":8.75,"dir":153,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T21:00Z","lead_h":18.3,"hs":2.2,"tp":null,"tm":8.8,"dir":153,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T22:00Z","lead_h":19.3,"hs":2.16,"tp":null,"tm":8.8,"dir":154,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Crowdy Head","valid_utc":"2026-11-30T23:00Z","lead_h":20.3,"hs":2.12,"tp":null,"tm":8.8,"dir":154,"grid":{"lat":-31.791668,"lng":152.87502}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T03:00Z","lead_h":0.3,"hs":1.22,"tp":null,"tm":7.1,"dir":116,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T04:00Z","lead_h":1.3,"hs":1.26,"tp":null,"tm":6.9,"dir":118,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T05:00Z","lead_h":2.3,"hs":1.32,"tp":null,"tm":6.75,"dir":121,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T06:00Z","lead_h":3.3,"hs":1.36,"tp":null,"tm":6.65,"dir":123,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T07:00Z","lead_h":4.3,"hs":1.4,"tp":null,"tm":6.6,"dir":125,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T08:00Z","lead_h":5.3,"hs":1.42,"tp":null,"tm":6.55,"dir":126,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T09:00Z","lead_h":6.3,"hs":1.46,"tp":null,"tm":6.55,"dir":128,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T10:00Z","lead_h":7.3,"hs":1.48,"tp":null,"tm":6.6,"dir":129,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T11:00Z","lead_h":8.3,"hs":1.52,"tp":null,"tm":6.65,"dir":131,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T12:00Z","lead_h":9.3,"hs":1.54,"tp":null,"tm":6.7,"dir":132,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T13:00Z","lead_h":10.3,"hs":1.54,"tp":null,"tm":6.7,"dir":133,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T14:00Z","lead_h":11.3,"hs":1.54,"tp":null,"tm":6.75,"dir":134,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T15:00Z","lead_h":12.3,"hs":1.54,"tp":null,"tm":6.75,"dir":135,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T16:00Z","lead_h":13.3,"hs":1.56,"tp":null,"tm":6.8,"dir":136,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T17:00Z","lead_h":14.3,"hs":1.58,"tp":null,"tm":6.8,"dir":136,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T18:00Z","lead_h":15.3,"hs":1.6,"tp":null,"tm":6.85,"dir":137,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T19:00Z","lead_h":16.3,"hs":1.66,"tp":null,"tm":6.85,"dir":137,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T20:00Z","lead_h":17.3,"hs":1.72,"tp":null,"tm":6.9,"dir":136,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T21:00Z","lead_h":18.3,"hs":1.78,"tp":null,"tm":6.9,"dir":136,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T22:00Z","lead_h":19.3,"hs":1.8,"tp":null,"tm":6.9,"dir":136,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Tweed Offshore","valid_utc":"2026-11-30T23:00Z","lead_h":20.3,"hs":1.84,"tp":null,"tm":6.95,"dir":135,"grid":{"lat":-28.208336,"lng":153.70836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T03:00Z","lead_h":0.3,"hs":0.9,"tp":null,"tm":8.45,"dir":85,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T04:00Z","lead_h":1.3,"hs":0.9,"tp":null,"tm":8.4,"dir":86,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T05:00Z","lead_h":2.3,"hs":0.9,"tp":null,"tm":8.3,"dir":88,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T06:00Z","lead_h":3.3,"hs":0.9,"tp":null,"tm":8.15,"dir":89,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T07:00Z","lead_h":4.3,"hs":0.92,"tp":null,"tm":7.95,"dir":91,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T08:00Z","lead_h":5.3,"hs":0.96,"tp":null,"tm":7.65,"dir":94,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T09:00Z","lead_h":6.3,"hs":0.98,"tp":null,"tm":7.4,"dir":96,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T10:00Z","lead_h":7.3,"hs":1.02,"tp":null,"tm":7.2,"dir":99,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T11:00Z","lead_h":8.3,"hs":1.04,"tp":null,"tm":7,"dir":102,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T12:00Z","lead_h":9.3,"hs":1.08,"tp":null,"tm":6.8,"dir":105,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T13:00Z","lead_h":10.3,"hs":1.16,"tp":null,"tm":6.55,"dir":110,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T14:00Z","lead_h":11.3,"hs":1.26,"tp":null,"tm":6.25,"dir":116,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T15:00Z","lead_h":12.3,"hs":1.34,"tp":null,"tm":6.05,"dir":121,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T16:00Z","lead_h":13.3,"hs":1.4,"tp":null,"tm":6,"dir":123,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T17:00Z","lead_h":14.3,"hs":1.46,"tp":null,"tm":6.05,"dir":125,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T18:00Z","lead_h":15.3,"hs":1.52,"tp":null,"tm":6.1,"dir":127,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T19:00Z","lead_h":16.3,"hs":1.54,"tp":null,"tm":6.1,"dir":128,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T20:00Z","lead_h":17.3,"hs":1.58,"tp":null,"tm":6.1,"dir":129,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T21:00Z","lead_h":18.3,"hs":1.6,"tp":null,"tm":6.1,"dir":130,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T22:00Z","lead_h":19.3,"hs":1.62,"tp":null,"tm":6.1,"dir":129,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"Wide Bay","valid_utc":"2026-11-30T23:00Z","lead_h":20.3,"hs":1.62,"tp":null,"tm":6.15,"dir":129,"grid":{"lat":-25.791668,"lng":153.20836}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T03:00Z","lead_h":0.3,"hs":3.08,"tp":null,"tm":9.15,"dir":230,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T04:00Z","lead_h":1.3,"hs":3.04,"tp":null,"tm":9.25,"dir":230,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T05:00Z","lead_h":2.3,"hs":3.02,"tp":null,"tm":9.35,"dir":231,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T06:00Z","lead_h":3.3,"hs":2.98,"tp":null,"tm":9.45,"dir":231,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T07:00Z","lead_h":4.3,"hs":2.94,"tp":null,"tm":9.55,"dir":231,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T08:00Z","lead_h":5.3,"hs":2.88,"tp":null,"tm":9.65,"dir":231,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T09:00Z","lead_h":6.3,"hs":2.84,"tp":null,"tm":9.75,"dir":231,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T10:00Z","lead_h":7.3,"hs":2.78,"tp":null,"tm":9.85,"dir":231,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T11:00Z","lead_h":8.3,"hs":2.7,"tp":null,"tm":9.9,"dir":231,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T12:00Z","lead_h":9.3,"hs":2.64,"tp":null,"tm":10,"dir":231,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T13:00Z","lead_h":10.3,"hs":2.58,"tp":null,"tm":10.05,"dir":231,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T14:00Z","lead_h":11.3,"hs":2.52,"tp":null,"tm":10.15,"dir":232,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T15:00Z","lead_h":12.3,"hs":2.46,"tp":null,"tm":10.2,"dir":232,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T16:00Z","lead_h":13.3,"hs":2.4,"tp":null,"tm":10.25,"dir":232,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T17:00Z","lead_h":14.3,"hs":2.36,"tp":null,"tm":10.3,"dir":232,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T18:00Z","lead_h":15.3,"hs":2.3,"tp":null,"tm":10.35,"dir":232,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T19:00Z","lead_h":16.3,"hs":2.24,"tp":null,"tm":10.4,"dir":232,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T20:00Z","lead_h":17.3,"hs":2.18,"tp":null,"tm":10.45,"dir":232,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T21:00Z","lead_h":18.3,"hs":2.12,"tp":null,"tm":10.5,"dir":232,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T22:00Z","lead_h":19.3,"hs":2.08,"tp":null,"tm":10.55,"dir":232,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"INVERLOCH","valid_utc":"2026-11-30T23:00Z","lead_h":20.3,"hs":2.02,"tp":null,"tm":10.55,"dir":233,"grid":{"lat":-38.791668,"lng":145.79167}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T03:00Z","lead_h":0.3,"hs":1.56,"tp":null,"tm":10.75,"dir":242,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T04:00Z","lead_h":1.3,"hs":1.58,"tp":null,"tm":10.7,"dir":242,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T05:00Z","lead_h":2.3,"hs":1.6,"tp":null,"tm":10.6,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T06:00Z","lead_h":3.3,"hs":1.62,"tp":null,"tm":10.55,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T07:00Z","lead_h":4.3,"hs":1.6,"tp":null,"tm":10.65,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T08:00Z","lead_h":5.3,"hs":1.6,"tp":null,"tm":10.8,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T09:00Z","lead_h":6.3,"hs":1.58,"tp":null,"tm":10.95,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T10:00Z","lead_h":7.3,"hs":1.56,"tp":null,"tm":11.1,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T11:00Z","lead_h":8.3,"hs":1.56,"tp":null,"tm":11.2,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T12:00Z","lead_h":9.3,"hs":1.54,"tp":null,"tm":11.3,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T13:00Z","lead_h":10.3,"hs":1.52,"tp":null,"tm":11.3,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T14:00Z","lead_h":11.3,"hs":1.5,"tp":null,"tm":11.25,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T15:00Z","lead_h":12.3,"hs":1.48,"tp":null,"tm":11.2,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T16:00Z","lead_h":13.3,"hs":1.46,"tp":null,"tm":11.15,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T17:00Z","lead_h":14.3,"hs":1.44,"tp":null,"tm":11.15,"dir":240,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T18:00Z","lead_h":15.3,"hs":1.42,"tp":null,"tm":11.1,"dir":240,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T19:00Z","lead_h":16.3,"hs":1.38,"tp":null,"tm":11.05,"dir":240,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T20:00Z","lead_h":17.3,"hs":1.36,"tp":null,"tm":10.95,"dir":240,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T21:00Z","lead_h":18.3,"hs":1.32,"tp":null,"tm":10.85,"dir":240,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T22:00Z","lead_h":19.3,"hs":1.28,"tp":null,"tm":10.8,"dir":240,"grid":{"lat":-35.541668,"lng":136.95836}}
+{"run_utc":"2026-11-30T02:44Z","site":"NORTH-KANGAROO-ISLAND","valid_utc":"2026-11-30T23:00Z","lead_h":20.3,"hs":1.26,"tp":null,"tm":10.7,"dir":241,"grid":{"lat":-35.541668,"lng":136.95836}}
