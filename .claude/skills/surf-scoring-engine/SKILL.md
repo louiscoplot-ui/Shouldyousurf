@@ -5,6 +5,9 @@ description: Expert en physique des vagues et scoring surf mondial. Utiliser qua
 
 # Surf Scoring Engine
 
+Les bandes ci-dessous sont l'intention de départ. Le moteur interpole entre leurs centres (aucun palier).
+En cas d'écart, `prodScoring.js` et ses tests priment. Lire aussi `docs/claude/scoring.md`.
+
 ## Règle absolue — LA TAILLE EST SOUVERAINE
 Période + vent + direction + marée ajustent DANS la bande de taille. Jamais au-dessus.
 Maximum combiné de tous les bonus hors-taille : +35% du baseSizeScore.

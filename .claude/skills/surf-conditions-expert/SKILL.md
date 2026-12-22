@@ -30,7 +30,7 @@ France/Portugal : swell NW-W (260-310°), offshore E continental, sept-mars.
 Californie      : swell NW hiver (290-320°), SW été (200-230°).
 
 ## Validation terrain obligatoire après chaque modif scoring
-CAS 1 : 0.3m/8s/offshore 10  → score max 12 tous niveaux
+CAS 1 : 0.3m/8s/offshore 10  → score max 12, sauf first_timer (whitewash = sa zone)
 CAS 2 : 1.0m/11s/offshore 15 → early_int 70-80
 CAS 3 : 2.0m/14s/offshore 12 → advanced 80-90, early_int SKIP
 CAS 4 : 1.2m/7s/onshore 20   → tous max 25
